@@ -1,0 +1,1 @@
+-keep class com.gghelper.app.root.RootMemoryService { *; }

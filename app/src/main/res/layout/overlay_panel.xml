@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="330dp"
+    android:layout_height="wrap_content"
+    android:background="#E8121417"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+    <!-- Header bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="GG Helper Overlay"
+            android:textColor="#00E5A0"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/ovBtnMinimize"
+            android:layout_width="40dp"
+            android:layout_height="36dp"
+            android:minWidth="0dp"
+            android:padding="0dp"
+            android:text="—" />
+
+        <Button
+            android:id="@+id/ovBtnClose"
+            android:layout_width="40dp"
+            android:layout_height="36dp"
+            android:layout_marginStart="4dp"
+            android:minWidth="0dp"
+            android:padding="0dp"
+            android:text="✕" />
+    </LinearLayout>
+
+    <!-- Process picker -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <Spinner
+            android:id="@+id/ovSpinnerProcess"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:background="#1E2229" />
+
+        <Button
+            android:id="@+id/ovBtnRefresh"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:layout_marginStart="4dp"
+            android:minWidth="0dp"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:text="↻" />
+    </LinearLayout>
+
+    <!-- Scan value + type -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/ovEditValue"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1.2"
+            android:hint="Value (e.g. 1140)"
+            android:inputType="text"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#8A94A6"
+            android:textSize="13sp" />
+
+        <Spinner
+            android:id="@+id/ovSpinnerType"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="0.9"
+            android:layout_marginStart="4dp"
+            android:background="#1E2229" />
+    </LinearLayout>
+
+    <!-- New Scan / Refine -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/ovBtnScan"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_weight="1"
+            android:text="Scan"
+            android:textSize="12sp" />
+
+        <Spinner
+            android:id="@+id/ovSpinnerRefine"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_weight="1"
+            android:layout_marginStart="4dp"
+            android:background="#1E2229" />
+
+        <Button
+            android:id="@+id/ovBtnRefine"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_weight="0.9"
+            android:layout_marginStart="4dp"
+            android:text="Refine"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- Address + New Value -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/ovEditAddress"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1.3"
+            android:hint="Address (0x...)"
+            android:inputType="text"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#8A94A6"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/ovEditNewVal"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="0.9"
+            android:layout_marginStart="4dp"
+            android:hint="New Val"
+            android:inputType="text"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#8A94A6"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <!-- Read / Write / Write All / Freeze / Stop -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/ovBtnRead"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_weight="0.9"
+            android:minWidth="0dp"
+            android:padding="0dp"
+            android:text="Read"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/ovBtnWrite"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_weight="0.9"
+            android:layout_marginStart="3dp"
+            android:minWidth="0dp"
+            android:padding="0dp"
+            android:text="Write"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/ovBtnWriteAll"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_weight="1.1"
+            android:layout_marginStart="3dp"
+            android:minWidth="0dp"
+            android:padding="0dp"
+            android:text="Write All"
+            android:textSize="10sp" />
+
+        <Button
+            android:id="@+id/ovBtnFreeze"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_weight="1"
+            android:layout_marginStart="3dp"
+            android:minWidth="0dp"
+            android:padding="0dp"
+            android:text="Freeze"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/ovBtnUnfreeze"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_weight="0.8"
+            android:layout_marginStart="3dp"
+            android:minWidth="0dp"
+            android:padding="0dp"
+            android:text="Stop"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <!-- Compact Log -->
+    <ScrollView
+        android:id="@+id/ovScrollLog"
+        android:layout_width="match_parent"
+        android:layout_height="110dp"
+        android:layout_marginTop="6dp"
+        android:background="#0B0D10"
+        android:padding="6dp">
+
+        <TextView
+            android:id="@+id/ovTextLog"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:textColor="#D1FAE5"
+            android:textSize="11sp" />
+    </ScrollView>
+
+</LinearLayout>
