@@ -108,7 +108,7 @@ object RootMemoryService {
                 .start()
             val out = p.inputStream.bufferedReader().readText()
             p.waitFor()
-            val m = Regex("([a-zA-Z0-9_]+(?:\.[a-zA-Z0-9_]+)+)/").find(out)
+            val m = Regex("""([a-zA-Z0-9_]+(?:\.[a-zA-Z0-9_]+)+)/""").find(out)
             m?.groupValues?.get(1) ?: ""
         } catch (_: Exception) {
             ""
